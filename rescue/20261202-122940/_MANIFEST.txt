@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-02 12:29:44 CST
+上游 head: b9de2f57018346ff79de3548b15230f3ccd71b32
+被删文件数: 1
+---
+packages/iptv-1.1.0.zip
