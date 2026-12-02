@@ -1,0 +1,10 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-02 21:25:04 CST
+上游 head: fe052f528afe63e98749f24bc8b886d173c846f1
+被删文件数: 3
+---
+packages/qjs-1.0.6.apk
+packages/qjs-arm32-1.0.0.apk
+packages/qjs-win-1.0.6.zip
