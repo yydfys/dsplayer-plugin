@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-02 15:04:10 CST
+上游 head: 0f8bdfbfd8a6ca338e75377efb6e5db29d683db3
+被删文件数: 1
+---
+packages/lx-sync-2.1.2.zip
