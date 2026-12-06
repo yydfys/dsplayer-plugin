@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-06 13:31:26 CST
+上游 head: 77485df32240deb378bd7186f2926d9035b1dff0
+被删文件数: 1
+---
+packages/web-games-1.0.0.zip
