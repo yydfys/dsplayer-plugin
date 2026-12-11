@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-12 01:31:03 CST
+上游 head: f463fb75463abb1c49921e1666228e0dd50d0e64
+被删文件数: 1
+---
+packages/demo-sources-1.2.16.zip
