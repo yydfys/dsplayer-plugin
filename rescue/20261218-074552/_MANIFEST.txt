@@ -1,0 +1,12 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-18 07:45:53 CST
+上游 head: e673a389a8ec68ebf2e7db9f498b863cd86e0b50
+被删文件数: 5
+---
+packages/clash-meta-1.19.32.zip
+packages/danmu-1.0.1.zip
+packages/frp-0.71.0.zip
+packages/go-music-dl-1.1.1.zip
+packages/iptv-1.1.1.zip
