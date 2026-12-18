@@ -1,0 +1,9 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-18 22:17:11 CST
+上游 head: 3bdc73fc5d214d41fa8b7d963777129e8ce6efc5
+被删文件数: 2
+---
+packages/fs-1.0.2.apk
+packages/fs-arm32-1.0.2.apk
