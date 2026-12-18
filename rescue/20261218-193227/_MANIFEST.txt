@@ -1,0 +1,9 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-18 19:32:30 CST
+上游 head: 45518e95a2c2a0c431eb2d35848d74190cd52e93
+被删文件数: 2
+---
+packages/ijk-1.1.0.apk
+packages/ijk-arm32-1.1.0.apk
