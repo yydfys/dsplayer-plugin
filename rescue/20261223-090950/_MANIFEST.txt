@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-23 09:09:52 CST
+上游 head: a3bb46de30599099589ebbedad36a7a51cc2a9ca
+被删文件数: 1
+---
+packages/web-rules-1.0.1.zip
