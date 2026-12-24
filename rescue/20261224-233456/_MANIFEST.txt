@@ -1,0 +1,10 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-24 23:34:59 CST
+上游 head: 819988f43d6b317ab714a07fd81bcacf93c71539
+被删文件数: 3
+---
+packages/mediaProxy-1.2.2.zip
+packages/mediaProxy-1.2.3.zip
+packages/mediaProxy-win-1.0.0.zip
