@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-25 11:14:12 CST
+上游 head: ac0c36cdeade8dbc70bc571797a1a7eb56f323ba
+被删文件数: 1
+---
+packages/pan-driver-1.0.2.zip
