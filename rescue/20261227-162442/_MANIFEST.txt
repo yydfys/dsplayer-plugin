@@ -1,0 +1,12 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-27 16:24:44 CST
+上游 head: 0e45affa39073a3eaa375763778d2482b1d3e1ba
+被删文件数: 5
+---
+packages/ijk-1.1.1.apk
+packages/ijk-arm32-1.1.1.apk
+packages/mpv-1.0.5.apk
+packages/mpv-arm32-1.0.0.apk
+packages/mpv-win-1.0.0.zip
