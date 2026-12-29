@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-30 00:59:47 CST
+上游 head: 3678e988c231c405367c2a5b1964ab30210ba059
+被删文件数: 1
+---
+packages/vpm-runtime-1.0.1.apk
