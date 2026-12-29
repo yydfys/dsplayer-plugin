@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-29 22:55:12 CST
+上游 head: b6fbccbb99c02613ffa1b13330e2cb71dbb83c8d
+被删文件数: 1
+---
+packages/miniapp-1.0.0.apk
