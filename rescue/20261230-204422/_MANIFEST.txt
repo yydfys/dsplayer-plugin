@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-30 20:44:24 CST
+上游 head: 81ed6bc260750b8b4b04655dcddee9fcdb5a2f78
+被删文件数: 1
+---
+packages/python-win-1.2.3.zip
