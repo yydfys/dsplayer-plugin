@@ -1,0 +1,9 @@
+# 上游删文件归档清单
+上游: hjdhnx/dsplayer-plugin
+我的仓库: yydfys/dsplayer-plugin (main)
+时间: 2026-12-30 20:30:58 CST
+上游 head: 730cd1f525a51bc70f30a2a73cd6d07fdb7ee6b1
+被删文件数: 2
+---
+packages/DsPlayer-Python-plugin-1.2.3-arm64.apk
+packages/demo-sources-1.2.20.zip
